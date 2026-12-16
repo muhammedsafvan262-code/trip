@@ -1,0 +1,6 @@
+{
+  "name": "TripMate",
+  "description": "Smart trip planner, multi-stop Google Maps route calculator, fuel cost estimator, budget tracker, and group expense splitter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
